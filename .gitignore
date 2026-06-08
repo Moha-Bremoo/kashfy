@@ -1,0 +1,42 @@
+# ── macOS ────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Python (academic-scheduler) ──────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# ── Next.js (academic-scheduler-web) ─────────────────────────
+academic-scheduler-web/.next/
+academic-scheduler-web/out/
+academic-scheduler-web/node_modules/
+academic-scheduler-web/.env*.local
+academic-scheduler-web/npm-debug.log*
+academic-scheduler-web/yarn-debug.log*
+academic-scheduler-web/yarn-error.log*
+
+# ── Firebase ─────────────────────────────────────────────────
+academic-scheduler-web/.firebase/
+.firebaserc.local
+
+# ── Output / generated files ─────────────────────────────────
+academic-scheduler/output_test/
+*.docx
+
+# ── Editor / IDE ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo

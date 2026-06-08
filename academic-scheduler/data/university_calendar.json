@@ -1,0 +1,54 @@
+{
+  "university_name": "جامعة الملك عبدالعزيز",
+  "academic_year": "1446-1447هـ / 2025-2026م",
+  "off_days": [
+    {
+      "name": "اليوم الوطني السعودي",
+      "name_en": "Saudi National Day",
+      "start": "2025-09-23",
+      "end": "2025-09-23"
+    },
+    {
+      "name": "إجازة عيد الأضحى المبارك",
+      "name_en": "Eid Al-Adha Holiday",
+      "start": "2025-06-04",
+      "end": "2025-06-12"
+    },
+    {
+      "name": "إجازة عيد الفطر المبارك",
+      "name_en": "Eid Al-Fitr Holiday",
+      "start": "2025-03-28",
+      "end": "2025-04-06"
+    },
+    {
+      "name": "الإجازة المنتصفية - الفصل الأول",
+      "name_en": "Mid-Semester Break - Semester 1",
+      "start": "2025-11-01",
+      "end": "2025-11-08"
+    },
+    {
+      "name": "الإجازة المنتصفية - الفصل الثاني",
+      "name_en": "Mid-Semester Break - Semester 2",
+      "start": "2026-03-21",
+      "end": "2026-03-28"
+    },
+    {
+      "name": "إجازة نهاية الفصل الأول",
+      "name_en": "End of Semester 1 Holiday",
+      "start": "2026-01-01",
+      "end": "2026-01-10"
+    },
+    {
+      "name": "يوم التأسيس السعودي",
+      "name_en": "Saudi Founding Day",
+      "start": "2026-02-22",
+      "end": "2026-02-22"
+    },
+    {
+      "name": "إجازة بداية العام الدراسي",
+      "name_en": "Academic Year Start Break",
+      "start": "2025-08-17",
+      "end": "2025-08-24"
+    }
+  ]
+}
